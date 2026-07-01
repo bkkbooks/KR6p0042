@@ -1,0 +1,210 @@
+canonical_identifier: bkk:krp/KR6p0042/v1
+canonical_location: https://kanripo.org/bkk/KR6p0042/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 淨土論
+  identifiers:
+    alt_id:
+    - T47n1963
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T47/T47n1963.xml
+    old_id: T47n1963
+  edition:
+    short: bkk
+editions:
+- short: 甲
+  label: 甲
+  source_xml_id: wit1
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6p0042_000.yaml, hash: 'sha256:6210422bf16cae1e818b07451ac57aa6637c5c7859bdb55b4d73c88490cc3cc8'}
+  - {seq: 1, filename: KR6p0042_001.yaml, hash: 'sha256:deb6aa762aa9aace5d2330916bbe8fa623804339fda9008f33414d1f8c593b91'}
+  - {seq: 2, filename: KR6p0042_002.yaml, hash: 'sha256:ac01f0ce997a062ca3fdfd3bd7a70425756c4b9cd33e6eeb208bbdf9a29be5e6'}
+  - {seq: 3, filename: KR6p0042_003.yaml, hash: 'sha256:8deabf6b840783faca8f413d2f8c08b130dd5b77bf65c26ec33132d7cfa89be5'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6p0042_000.markers.yaml, hash: 'sha256:0a87fdc2ffbe22a3e66c6be58bc2bba8c0c9c0b7ad540a96967a432944122fd9'}
+  - {seq: 1, role: markers, filename: assets/KR6p0042_001.markers.yaml, hash: 'sha256:2b020e4bdf645535a642390713761e76e8f6520f72bc7361bb940a15048ccb09'}
+  - {seq: 2, role: markers, filename: assets/KR6p0042_002.markers.yaml, hash: 'sha256:6e6d1e66f376bca097bd44b5e36f3b5d774d17d1b472ae7eef608e4bd9e5f506'}
+  - {seq: 3, role: markers, filename: assets/KR6p0042_003.markers.yaml, hash: 'sha256:f9e3814d99b86458ef08a62eef5e8e6c2604bceee4f6a40cad7f511b5c6192c8'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6p0042_T_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 淨土論序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0042_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 9149
+  label: 淨土論卷上
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0042_T_001-mulu-1
+    span:
+    - body
+    - 301
+    - 301
+  label: 1 定士體性
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0042_T_001-mulu-2
+    span:
+    - body
+    - 3823
+    - 3823
+  label: 2 定往生人
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0042_T_001-mulu-3
+    span:
+    - body
+    - 6703
+    - 6703
+  label: 3 定往生因
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6p0042_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 8866
+  label: 淨土論卷中
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6p0042_T_002-mulu-1
+    span:
+    - body
+    - 9
+    - 9
+  label: 4 出道理
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6p0042_T_002-mulu-2
+    span:
+    - body
+    - 2191
+    - 2191
+  label: 5 引聖教為證
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6p0042_T_003-juan-start
+    span:
+    - body
+    - 0
+    - 9784
+  label: 淨土論卷下
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6p0042_T_003-mulu-1
+    span:
+    - body
+    - 9
+    - 9
+  label: 6 引現得往生人相貌
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6p0042_T_003-mulu-2
+    span:
+    - body
+    - 148
+    - 148
+  label: 比丘僧得往生者六人
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6p0042_T_003-mulu-3
+    span:
+    - body
+    - 2101
+    - 2101
+  label: 比丘尼得往生者四人
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6p0042_T_003-mulu-4
+    span:
+    - body
+    - 2508
+    - 2508
+  label: 優婆塞得往生者五人
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6p0042_T_003-mulu-5
+    span:
+    - body
+    - 3439
+    - 3439
+  label: 優婆夷得往生者五人
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6p0042_T_003-mulu-6
+    span:
+    - body
+    - 4252
+    - 4252
+  label: 7 將西方兜率相對挍量優劣
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6p0042_T_003-mulu-7
+    span:
+    - body
+    - 5034
+    - 5034
+  label: 8 明教興時節
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6p0042_T_003-mulu-8
+    span:
+    - body
+    - 5732
+    - 5732
+  label: 9 教人欣厭勸進其心
+  type: mulu
+  level: 1
+hash: sha256:59bc36a94957a0d68bdff4b24ff6bfb0bd21fe0bdb0a68e4d263e44b7120b058
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
