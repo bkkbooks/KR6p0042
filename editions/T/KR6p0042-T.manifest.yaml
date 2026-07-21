@@ -19,12 +19,12 @@ metadata:
     short: T
 assets:
   parts:
-  - {seq: 0, filename: KR6p0042_000-T.yaml, hash: 'sha256:51f948862ffcba2e5e6a753205ac6ede6e02a9788f7cc74ff7102b146b7abb93'}
+  - {seq: 0, filename: KR6p0042_000-T.yaml, hash: 'sha256:d72a81c14677e15f171b47bc008a7771fa7f4219024feb0abe84eff0f22d31eb'}
   - {seq: 1, filename: KR6p0042_001-T.yaml, hash: 'sha256:3fd5bb0af5ce9a762788d651a6e4bc310507914e8814fefd5f866ae0287c2d58'}
   - {seq: 2, filename: KR6p0042_002-T.yaml, hash: 'sha256:291b3300502e6643c2301248ed0810ac8d028de5cd08ad6e15eaefc730f9c492'}
   - {seq: 3, filename: KR6p0042_003-T.yaml, hash: 'sha256:276ce26217de6e657b3551b8a15cf64c40a05af18c745f381488e1ff903bb83a'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6p0042_000-T.markers.yaml, hash: 'sha256:cec80cd4b2b3d07efa713afee69a923a4d3720483717fa774f7ebef148c2a157'}
+  - {seq: 0, role: markers, filename: assets/KR6p0042_000-T.markers.yaml, hash: 'sha256:b6ae1635a5ed4f8c25e3bd3ef017adaca5ebdb2e48a44e7ad929b269d2a3c63b'}
   - {seq: 1, role: markers, filename: assets/KR6p0042_001-T.markers.yaml, hash: 'sha256:0de3d88fb57c733e27c2f3c385f96209b5c1112373a7035124db9b55e2556faf'}
   - {seq: 2, role: markers, filename: assets/KR6p0042_002-T.markers.yaml, hash: 'sha256:7956a6217c397c1e63d512ec57ef9558e9afb686f7d370f509e69e61d8fdb80d'}
   - {seq: 3, role: markers, filename: assets/KR6p0042_003-T.markers.yaml, hash: 'sha256:dd0e737d8665b9e9c4a828d427c44faca77b1401f71fb91cdb095ef5aa0909b6'}
@@ -33,7 +33,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6p0042_T_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 淨土論序
@@ -199,4 +199,4 @@ table_of_contents:
   label: 9 教人欣厭勸進其心
   type: mulu
   level: 1
-hash: sha256:8888d06e482427bcf04f2f6226a40918055c2f17b4d7f81d8806c86dddbba130
+hash: sha256:e59021d2d109e830744adbdbf373108433dd365d1d0e4d348d18460ec8220ab1
